@@ -1,5 +1,4 @@
 <?php 
-require_once 'config/database.php';
 // Ce fichier permet de gérer la connexion à la base de données
 // logique de connexion a la database
 

@@ -1,5 +1,6 @@
 <?php
 require_once 'config/database.php';
+$pdo = dbConnexion();
 
 if (isset($_GET['id'])) {
     $id = $_GET['id'];
