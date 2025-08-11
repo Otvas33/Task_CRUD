@@ -1,9 +1,10 @@
-<?php 
+<?php
 // Ce fichier permet de gérer la connexion à la base de données
 // logique de connexion a la database
 
 //fonction qui crée et renvoi une connexion a la db
-function dbConnexion() {
+function dbConnexion()
+{
     //information pour se connecter
     //l'endroit ou est ma database
     $host = "localhost";
@@ -29,9 +30,7 @@ function dbConnexion() {
         $pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
 
         return $pdo;
-
     } catch (PDOException $e) {
         die("Erreur durant la co a la db: " . $e->getMessage());
-    }    
+    }
 }
-

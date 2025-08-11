@@ -9,26 +9,37 @@ $tasks = $stmt->fetchAll();
 
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Liste des tâches</title>
     <link rel="stylesheet" href="assets/style/style.css">
     <style>
-        table { width: 100%; border-collapse: collapse; }
-        th, td { border: 1px solid #e6e6e6; padding: 10px; text-align: left; }
-        th { background: #fafafa; }
-        .actions a { margin-right: 8px; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid #e6e6e6;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background: #fafafa;
+        }
+
+        .actions a {
+            margin-right: 8px;
+        }
     </style>
-    </head>
+</head>
+
 <body>
-    <header>
-        <nav>
-            <ul>
-                <li><a href="add_task.php">Ajouter une tâche</a></li>
-            </ul>
-        </nav>
-    </header>
+    <?php include 'header.php'; ?>
 
     <main>
         <h1>Liste des tâches</h1>
@@ -66,5 +77,5 @@ $tasks = $stmt->fetchAll();
         <?php endif; ?>
     </main>
 </body>
-</html>
 
+</html>
